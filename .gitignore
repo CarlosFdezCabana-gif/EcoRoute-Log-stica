@@ -1,0 +1,17 @@
+# Archivos de compilación de Java
+*.class
+bin/
+target/
+
+# Configuraciones de editores (IDE)
+.idea/
+.vscode/
+*.iml
+.settings/
+.project
+.classpath
+
+# Archivos de sistema y logs
+*.log
+.DS_Store
+Thumbs.db
